@@ -22,7 +22,7 @@ app.MapPost("/login", async context =>
     if (username == "admin" && password == "Admin@123")
     {
         // Redirect to dashboard
-        context.Response.Redirect("/index.html");
+        return Results.Redirect("/dashboard.html");
     }
     else
     {
